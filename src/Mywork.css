@@ -1,0 +1,138 @@
+.mywork{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     width: 90VW;
+   height: 120VH;
+   border-radius: 30px;
+   overflow: hidden;
+   box-shadow: 0 0 20px rgba(0,0,0,0.3);
+   margin: 50px;
+    gap: 10px;
+  
+
+}
+.mywork-title{
+    position: relative;
+}.mywork-title h1{
+    padding: 0px 30px;
+    font-size: 50px;
+    font-weight: 600;
+}
+.mywork-title img{
+    
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+.mywork-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0px;
+  
+}
+.mywork-container img{
+    box-sizing: border-box;
+    width: 219px;
+    height: 180px;
+    transition: 0.3s;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+
+}
+.mywork-container img:hover{
+    transform: scale(1.10);
+    border: 4px solid #ff00ff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.mywork-showmore{
+    display: flex;
+    gap: 30px;
+    border-radius: 40px;
+    border: 2px solid white;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 80px;
+    transition: 0.6s;
+    cursor: pointer;
+}
+
+.mywork-showmore:hover{
+    background-color: yellowgreen;
+    transform: 0.5s;
+}
+/* Tablets and small laptops */
+@media (max-width: 1024px) {
+    .mywork {
+        width: 95vw;
+        height: auto;
+        margin: 40px 20px;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .mywork-title h1 {
+        font-size: 40px;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .mywork-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        justify-items: center;
+    }
+
+    .mywork-container img {
+        width: 200px;
+        height: 160px;
+    }
+
+    .mywork-showmore {
+        font-size: 18px;
+        padding: 10px 18px;
+        margin-bottom: 60px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .mywork {
+        width: 100vw;
+        margin: 30px 10px;
+        gap: 15px;
+    }
+
+    .mywork-title h1 {
+        font-size: 28px;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .mywork-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .mywork-container img {
+        width: 90%;
+        height: auto;
+    }
+
+    .mywork-showmore {
+        font-size: 16px;
+        padding: 8px 16px;
+        margin-bottom: 40px;
+        width: 80%;
+        text-align: center;
+    }
+}
